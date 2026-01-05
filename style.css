@@ -1,0 +1,174 @@
+body{
+    margin: 0;
+    padding: 0;
+    
+    font-family: "Poppins";
+    font-weight: 100;
+    font-style:normal;
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+
+}
+header{
+    text-align: center;
+    background-color: #2d2d2d;
+    padding: 10px;
+    color: #ffffff;
+   
+}
+.profile-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    padding: 20px;
+}
+.profile-text{
+    flex: 1;
+}
+.profile-pic{
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    margin: 50px;
+    object-fit: cover;
+}
+.college-content{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px;
+}
+.college-text{
+    flex: 1;
+}
+.college-pic{
+    width: 350px;
+    height: 250px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+.container{
+    display: flex;
+    min-height: 100vh;
+}
+.sidebar{
+    background-color: #252525;
+    width: 250px;
+    padding:20px 0px 20px 0px;
+     
+    position: sticky;
+    top: 0px;
+}
+.menu-item{
+   padding: 15px 30px;
+    cursor: pointer;
+    border-left: 4px solid transparent;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    color: #b0b0b0;
+    transition: all 0.4s ease;
+}
+.menu-item:hover{
+    background-color: #3a3a3a;
+   
+    color: #ffffff;
+}
+.menu-item.active {
+    color: #ffffff;
+}
+.menu-item::before {
+    font-size: 15px;
+    opacity: 0;
+    margin-right: 8px;
+    transition: opacity 0.4s ease;
+}
+
+.menu-item:hover::before {
+    opacity: 1;
+}
+.menu-item.active::before {
+    opacity: 1;
+}
+.content{
+    background-color: #1e1e1e;
+    width: 100%;
+    color: #e0e0e0;
+    overflow-y: auto;
+}
+h2{
+    
+    border-left: 2px solid #667eea;
+    font-weight: 60;
+    border-left: 2px solid gray;
+    padding-left: 10px;
+}
+#favourite-actress-section {
+    margin: 20px;
+    padding-bottom: 20px;
+}
+#favourite-actress-section h2 {
+  margin-top: 40px;
+}
+.actress-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+}
+.actress-text {
+    flex: 1;
+}
+.movie-section {
+    margin-top: 30px;
+}
+.college-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px;
+}
+.college-text {
+    flex: 1;
+}
+.college-pic {
+    width: 350px;
+    height: 250px;
+    border-radius: 20px;
+    object-fit: cover;
+    margin-top: 30px;
+}
+.movie-images {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    min-width: 300px;
+}
+.movie-pic, .vibha-pic {
+    width: 300px;
+    border-radius: 20px;
+    object-fit: cover;
+}
+.pooja-pic {
+    width: 300px;
+    border-radius: 20px;
+    object-fit: cover;
+}.temple-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 20px;
+}
+.temple-text {
+    flex: 1;
+}
+.temple-pic {
+    width: 350px;
+    height: 250px;
+    border-radius: 20px;
+    object-fit: cover;
+}
